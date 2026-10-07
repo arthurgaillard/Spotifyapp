@@ -1,0 +1,8 @@
+# Datasets bruts : seul catalogue.parquet (extrait filtré) est publié
+spotify-tracks-dataset-detailed.csv
+spotify_tracks.csv
+# Version locale d'origine du script
+Conférence JdS - démo.py
+# Le code d'accès ne doit jamais être publié
+.streamlit/secrets.toml
+__pycache__/
